@@ -59,6 +59,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             break;
 
+            // Eliminar paqueteid
         case 'eliminar':
             unset($_SESSION['carrito'][$paqueteId]);
             regenerarSesion();
