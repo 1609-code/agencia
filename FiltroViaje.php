@@ -9,7 +9,7 @@
  */
 
 class FiltroViaje {
-    private string $nombreHotel;
+    private string $nombreHote;
     private string $ciudad;
     private string $pais;
     private string $fechaViaje;     // formato "YYYY-MM-DD"
